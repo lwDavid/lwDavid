@@ -1,71 +1,25 @@
 {
   "login": "lwDavid",
-  "updatedAt": "2026-11-28T21:00:17.963Z",
+  "updatedAt": "2026-11-29T08:50:45.261Z",
   "period": {
-    "from": "2025-11-28T21:00:17.963Z",
-    "to": "2026-11-28T21:00:17.963Z"
+    "from": "2025-11-29T08:50:45.261Z",
+    "to": "2026-11-29T08:50:45.261Z"
   },
   "calendarPeriod": {
-    "from": "2025-11-23T00:00:00.000Z",
-    "to": "2026-11-28T00:00:00.000Z"
+    "from": "2025-11-30T00:00:00.000Z",
+    "to": "2026-11-29T00:00:00.000Z"
   },
   "calendarSource": "https://github.com/users/lwDavid/contributions",
   "contributions": {
-    "total": 902,
-    "apiTotal": 742,
-    "pullRequests": 287,
+    "total": 903,
+    "apiTotal": 743,
+    "pullRequests": 288,
     "commits": 230,
     "reviews": 70,
     "issues": 120,
     "repositories": 9,
     "restrictedContributions": 26,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-11-23",
-            "weekday": 0,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-11-24",
-            "weekday": 1,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-11-25",
-            "weekday": 2,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-11-26",
-            "weekday": 3,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-11-27",
-            "weekday": 4,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-11-28",
-            "weekday": 5,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-11-29",
-            "weekday": 6,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -2455,6 +2409,16 @@
             "weekday": 6,
             "contributionCount": 11,
             "contributionLevel": "THIRD_QUARTILE"
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-11-29",
+            "weekday": 0,
+            "contributionCount": 1,
+            "contributionLevel": "FIRST_QUARTILE"
           }
         ]
       }
